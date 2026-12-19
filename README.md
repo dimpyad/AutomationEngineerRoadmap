@@ -31,15 +31,15 @@ Do not treat this roadmap as a list of tools to collect on a resume. Every track
 ## Choose Your Track
 
 > **Note:**
-> - This roadmap is a **guideline**, not a complete syllabus adapt it to your stack and goals.
+> - This roadmap is a **guideline**, not a complete syllabus—adapt it to your stack and goals.
 > - **Tracks 01 and 02** are the core foundation; complete them before moving to the AI tracks (**04–06**).
 > - **Problem solving and critical thinking** aren't separate tracks because they apply to every step here.
 
 | Target Role | Recommended Tracks | Key Outcome |
 | :--- | :--- | :--- |
 | **SDET** | **01 → 02** *(Foundation)* + **03** | Master **system design fundamentals**, the full Test Pyramid (unit, integration, contract, E2E), ephemeral environments, deterministic guardrails, AWS/CI quality gates, **SLI/SLO/SLA & error budgets**, and performance/security checks. |
-| **AI-Enabled SDET** | **01 → 02** *(Prerequisite)* → **04 → 05** | Build on a solid SDET foundation to use AI coding tools safely, close coverage gaps, evaluate LLM/RAG outputs and test AI agents. |
-| **Quality / AI Eval Architect** | **01 → 06** + Capstones | Design shared test & evaluation platforms, define **SLIs/SLOs/error budgets** and NFR/security/AI release gates, and turn production failures into regression suites. |
+| **AI-Enabled SDET** | **01 → 02** *(Prerequisite)* → **04 → 05** | Build on a solid SDET foundation to use AI coding tools safely, close coverage gaps, evaluate LLM/RAG outputs, and test AI agents. |
+| **Quality / AI Eval Architect** | **All Tracks (01–06)** + **Capstones** | Shift from writing tests to **designing shared test & evaluation platforms**, owning **org-wide NFR & AI security release gates** (including red-teaming), and turning production incidents into automated regression suites. |
 
 ---
 
