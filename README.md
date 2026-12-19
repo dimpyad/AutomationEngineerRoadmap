@@ -1,391 +1,101 @@
-# Automation Engineer Roadmap
-This roadmap is designed to guide Automation Engineers seeking to expand their skill set. No matter if you're already good in this subject or just starting out, this guide will give you the tools and knowledge you need to stay ahead.
+# Automation Engineer Roadmap (2026 - 2027 Edition)
 
-### Prerequisite
-Basic understanding of software testing.
+> **A roadmap for Modern and AI-Enabled Automation Engineers**, moving beyond legacy tool checklists toward deterministic quality guardrails, performance & security testing, automated AI evaluation, and production-grade CI/CD gates.
 
-<details>
-<summary>Role of an Automation Engineer
-</summary>
-  
-- Define a robust test automation strategy aligned with project goals and technical requirements. Lead the implementation and execution of the strategy, ensuring efficient automation coverage.
-- Evaluate and Select Automation Tools and Libraries. Analyze and compare various automation tools and libraries based on project needs and team expertise.Recommend and justify the optimal toolset for successful automation initiatives.
-- Prioritize Automation Targets and Scope. Identify and prioritize tasks and processes suitable for automation across different testing layers (e.g., unit, integration, UI).Define the automation scope considering feasibility, ROI, and potential impact on quality.
-- Develop and Maintain Automation Framework. Design and build a flexible and scalable automation framework capable of web, API, and mobile test automation.Continuously improve and maintain the framework, ensuring code reusability and ease of integration.
-- Manage Automation Infrastructure and Environment. Set up and manage the necessary infrastructure for test automation execution, including tools, servers, and environments.
-Monitor and maintain the environment, ensuring smooth execution and timely troubleshooting.
-- Deliver Feedback and Optimize Processes. Facilitate rapid feedback loops by efficiently reporting test results and insights to the development team.Analyze automation performance and propose optimizations to improve efficiency and effectiveness.
-- Document Automation Approach and Tools. Create comprehensive documentation covering the chosen automation process, framework, tools, and evaluation reports.Maintain clear and detailed documentation for smooth onboarding and knowledge sharing within the team.
-- Contribution to improving product quality, reducing manual effort, and increasing development speed.
-- Collaboration with developers and testers to ensure effective integration of automation practices.
-</details>
+![Edition](https://img.shields.io/badge/Edition-2026--2027-blue)
+![Focus](https://img.shields.io/badge/Focus-AI--Enabled_SDET_%26_QE_Architecture-green)
+![Status](https://img.shields.io/badge/Status-Active_Modernization-orange)
 
+---
 
-<details>
-<summary>Foundational Pillars - Beginner Level
-</summary>
-  
-  #### Introduction to Problem Solving
-    
-  - Understanding Problem Specification.
-  - Algorithmic Thinking.
-  - Data organization.
-  - Writing the first Pseudocode.
-    
-  #### Programming Basics:
-  - Explore IDE features well.
-  - Learn fundamental programming constructs like I/O, variables, data types, loops, conditionals and functions.
-  - File handling.
-  - Practise basic algorithms and data structures. 
-  - Understand error handling and debugging techniques.
-  - Get familiar with version control system.
-    
-  #### OOP Concepts:
-  - Introduction to Packages, Classes and objects, Constructors and Access Modifiers.
-  - Understand the principles of object-oriented programming (OOP) like encapsulation, inheritance, polymorphism, and abstraction.
-  - Understand relationships between classes (association, aggregation, composition etc).
-  - Apply good class design principles for maintainability.
-  - Grasp object relationships and interactions (message passing, method calls).
-  
-  <details>
-  <summary>Projects
-  </summary>
+## What Changed in 2026–2027?
 
-   #### 1. Quiz Application:  
-   
-   #### Features:
-   - Create a variety of question types (multiple choice, true/false, short answer).
-   - Implement different difficulty levels.
-   - Track user scores and progress.
-   - Store and retrieve quiz data   
-   
-   #### Hint
-   - Model questions, answers, and user scores using classes.
-   - Use inheritance to create different question types.
-   - Implement methods for handling user input, checking answers, and calculating scores.
+The role of the Automation Engineer / SDET has shifted from automating web/mobile/service layers to **building reliable test infrastructure, enforcing non-functional & security gates, and evaluating non-deterministic AI features**.
 
-   #### 2. Personal Finance Tracker:  
-   #### Features:
-   - Track income, expenses, and account balances.
-   - Create budgets and categorize transactions.
-   - Generate reports on spending habits and financial progress.
-   
-   #### Hint
-   - Model accounts, transactions, and categories as classes.
-   - Use methods for calculating balances, generating reports, and visualizing financial data.
+- **Pruned:** Heavy Java-based exercises, console CRUD menu apps, and dated checklists *(preserved in the `v1-legacy-baseline` tag for reference)*.
+- **Upgraded:** Playwright-first web automation, full **Testing Pyramid** implementation (integration & contract testing), **deterministic guardrails** (linting, static analysis, mutation testing), **Testcontainers / ephemeral environments**, **advanced mocking** (WireMock, Floci), and **classic Performance & Security testing** (NFRs, SAST, DAST, pentesting basics, secret scans).
+- **Added:** Dedicated tracks for **AI-Assisted QA Workflows** *(including coverage gap analysis & dashboards)*, **LLM & RAG Evaluation**, **Testing AI Agents & Monitoring**, and **AI Security**.
 
-   ### 3. Restaurant Menu Management System:  
-   #### Features:
-   - Add, edit, and delete menu items. 
-   - Categorise dishes
-   - Calculate bills
-   - Print orders.
+---
 
-   #### Hint
-   - Create a "MenuItem" class with constructors for different dish types (drinks, appetisers, main courses).
-   - Use static methods for common tasks like printing the entire menu or calculating total bill.
-   - Implement inner classes for order details and customer information.
-   - Apply generics to handle different data types for menu items and order specifics.
-   - Develop a console based user interface for managing the menu and handling orders.
-   
-   #### Aditonal project ideas
-   - https://www.geeksforgeeks.org/java-projects/
-   - https://www.geeksforgeeks.org/python-projects-beginner-to-advanced/
-   - https://www.interviewbit.com/blog/c-sharp-projects/
-   - https://www.freecodecamp.org/news/javascript-projects-for-beginners/
+## Core Philosophy
 
-  </details>
-</details>
+Do not treat this roadmap as a list of tools to collect on a resume. Every track is designed to end with a **concrete engineering artifact**:
 
-<details>
-<summary>Deep Dive into Advanced Programming - Intermediate to Advanced Level
-</summary>
+- A runnable test or evaluation harness in GitHub
+- A CI/CD release gate with clear thresholds
+- A concise review checklist, quality dashboard, or evaluation scorecard
 
-  #### Advanced Programming Concepts:
-  - Explore advanced features of your chosen language (e.g., Java 8 streams, Python decorators etc).
-  - Learn functional programming concepts.
-  - Gain understanding of concurrency concepts and how to use those effectively.
-  - Learn error handling. Example: Utilize custom exceptions for clear and specific error categorization.
-  - Leverage exception chaining for propagating context and simplifying debugging.
+---
 
-<details>
-<summary>Projects
-</summary>
-  
-#### 1. Data Processing with Streams:
-Implement a program that reads a text file, filters out words containing a specific letter, sorts them alphabetically, and counts the occurrences of each word.
+## Choose Your Track
 
-Concepts:
-- Stream API for functional-style operations on collections
-- Lambda expressions and method references
-- Intermediate operations (filter, map, sort) and terminal operations (count, collect)
+> **Note:**
+> - This roadmap is a **guideline**, not a complete syllabus adapt it to your stack and goals.
+> - **Tracks 01 and 02** are the core foundation; complete them before moving to the AI tracks (**04–06**).
+> - **Problem solving and critical thinking** aren't separate tracks because they apply to every step here.
 
-#### 2. Functional Programming with Comparators:
-Create a program that compares and sorts a list of Person objects based on different criteria (name, age, height) using custom comparators.
+| Target Role | Recommended Tracks | Key Outcome |
+| :--- | :--- | :--- |
+| **SDET** | **01 → 02** *(Foundation)* + **03** | Master **system design fundamentals**, the full Test Pyramid (unit, integration, contract, E2E), ephemeral environments, deterministic guardrails, AWS/CI quality gates, **SLI/SLO/SLA & error budgets**, and performance/security checks. |
+| **AI-Enabled SDET** | **01 → 02** *(Prerequisite)* → **04 → 05** | Build on a solid SDET foundation to use AI coding tools safely, close coverage gaps, evaluate LLM/RAG outputs and test AI agents. |
+| **Quality / AI Eval Architect** | **01 → 06** + Capstones | Design shared test & evaluation platforms, define **SLIs/SLOs/error budgets** and NFR/security/AI release gates, and turn production failures into regression suites. |
 
-Concepts:
-- Functional interfaces and lambda expressions
-- Method references to existing methods
-- Comparator chaining for combining multiple criteria
+---
 
-#### 3. Concurrent File Processing:
-Develop a program that concurrently processes multiple files in a directory, performing tasks like counting lines, words, or characters.
+## Roadmap Tracks
 
-Concepts:
-- Use ExecutorService for managing threads
-- Use Callable for tasks that return results
-- Use Future for handling asynchronous results
-- Use Synchronization mechanisms (locks, synchronized blocks) to ensure thread safety
+| Track | Module | Focus Areas |
+| :--- | :--- | :--- |
+| **01** | [Modern SDET Foundations](tracks/01-modern-sdet-foundations.md) | Python/TS essentials, System Design fundamentals (APIs, microservices, queues, SQL/NoSQL), Test Automation Pyramid (integration & contract tests), Playwright (desktop & mobile web, Appium for native mobile), deterministic guardrails (linting, static analysis, mutation testing), Testcontainers & ephemeral environments**, advanced mocking (WireMock, Floci), flaky test management |
+| **02** | [Cloud, CI/CD & Quality Gates](tracks/02-cloud-cicd-quality-gates.md) | Git, GitHub Actions & quality gates , cloud cross-browser & real-device testing (BrowserStack / Sauce Labs), deployment practices (canary, blue/green, feature flags, rollbacks), AWS fundamentals (IAM, S3, ECS/Lambda, CloudWatch, Secrets Manager), reliability & observability (SLIs, SLOs, SLAs, error budgets, logs, metrics, traces) |
+| **03** | [Performance NFRs & App Security](tracks/03-performance-and-security.md) | Performance testing & NFRs (load, stress, spike, soak, p95/p99 latency with k6/Locust/JMeter), App Security (SAST, DAST, secret/dependency scans, API/OWASP Top 10 & pentesting basics) |
+| **04** | [AI-Assisted QA Workflows](tracks/04-ai-assisted-qa-workflows.md) | Governed use of Cursor / Claude Code / Copilot, prompt & context engineering, MCP basics, AI-assisted test coverage improvement & quality dashboards, PR review guardrails, avoiding "hope-driven prompting" |
+| **05** | [LLM, RAG & Agent Evaluation](tracks/05-llm-rag-and-agent-evals.md) | LLM & RAG evals (golden datasets, deterministic vs. LLM-as-judge with DeepEval / Ragas / Promptfoo), Testing AI Agents & Memory (tool calls, multi-step workflows, agent memory: recall, freshness, contradiction handling, forgetting & cross-user isolation, tracing failures with Langfuse / LangSmith) |
+| **06** | [AI Security & Red-Teaming](tracks/06-ai-security.md) | OWASP Top 10 for LLM Applications, adversarial testing (prompt injection, jailbreaks, PII/data leakage, cross-tenant memory leaks, unauthorized tool use) using Promptfoo red-team / LLM Vulnerability Scanner (Garak)|
 
-#### 4. Custom Exception Handling:
+---
 
-Create a library management system that throws custom exceptions for invalid book IDs, missing books, or overdue returns.
+## 2026–2027 Tool Stack Snapshot
 
-Concepts:
-- Extending Exception class to create custom exceptions
-- Throwing and catching custom exceptions
-- Exception chaining for preserving context information
-    
-</details>
+Choose **one** primary stack per layer and go deep rather than sampling everything:
 
-#### Clean Code Practices:
-- Readability: Write code that's easy to understand.
-- Maintainability: Structure code for easy modification and bug fixing.
-- Modularity: Break down code into well-defined, reusable components.
-- Documentation: Provide clear explanations of code functionality and intent.
-- Descriptive Naming: Use meaningful variable, function, and class names.
-- Meaningful Comments: Explain complex logic or non-obvious code sections.
-- Consistent Formatting: Adhere to a consistent code style guide for indentation, spacing, and newlines.
-- Error Handling: Implement robust error checking and handling mechanisms.
-- Refactoring: Regularly improve code structure without changing its external behavior.
-- Code Reviews: Learn various effective ways for performing code reviews.
+| Layer | Primary 2026–2027 Stack | When to Use Alternatives |
+| :--- | :--- | :--- |
+| **Languages** | **Python** *(AI evals, APIs, data pipelines)* & **TypeScript** *(Playwright / web)* | **Java / C#** when working inside established enterprise codebases. |
+| **Web, API & Mobile** | **Playwright** *(web & mobile web)*, **PyTest**, Postman / OpenAPI, **Pact** | **Appium** *(native/hybrid mobile)*, **Selenium** *(legacy)* |
+| **Mocking & Ephemeral Infra** | **Docker**, **Testcontainers**, **WireMock**, **Floci** *(cloud/service mocking)* | Shared staging envs only when full ephemeral isolation isn't feasible. |
+| **Cloud, CI/CD, Device Grids & Observability** | **GitHub Actions**, **BrowserStack** *(cross-browser & real devices)*, **AWS** *(IAM, S3, ECS/Lambda, CloudWatch)*, **OpenTelemetry** | **LambdaTest / Sauce Labs / AWS Device Farm**, GitLab CI / Jenkins, Azure / GCP, Datadog / Prometheus / ELK |
+| **Deterministic Guardrails** | **Ruff / ESLint**, **SonarQube / Semgrep**, **Stryker / Pitest / mutmut** *(mutation testing)* | Pair with strict branch protection rules before merging AI-authored PRs. |
+| **Performance & App Security** | **k6**, **Locust**, **OWASP ZAP**, **Semgrep / SonarQube**, **TruffleHog / Talisman** | **JMeter / Gatling** for JVM-heavy load testing environments. |
+| **AI Coding & Coverage** | **Claude Code**, **Cursor**, **GitHub Copilot**, Playwright MCP | Use for test generation, coverage gap discovery, and reporting dashboards—always under human review. |
+| **LLM, RAG & Agent Evals** | **DeepEval**, **Ragas**, **Promptfoo**, **Langfuse** *(open-source)*, **LangSmith** | Custom Python harnesses when domain rubrics need tight control. |
+| **AI Security & Red-Teaming** | **Promptfoo red-team**, **Garak**, OWASP LLM Top 10 | Internal guardrail proxies for PII scrubbing & policy enforcement. |
 
-<details>
-<summary>Project on Clean Code Practices
-</summary>
-  
-  - Start with any open source sample code and try to apply the clean code concepts
-  - Improve any of the above project already done using clean code practices now.
-    
-</details>
+---
 
-</details>
+## Capstones
 
-<details>
-<summary>Unit testing - Intermediate Level
-</summary>
+- **[Capstone Project Specs](projects/capstone-specs.md)** — Three self-contained portfolio projects aligned to each path:
+  1. **SDET Track:** Playwright + API/Contract tests + Testcontainers + GitHub Actions & BrowserStack
+  2. **Performance & Security Track:** k6 NFR thresholds + SAST/DAST/secret scan CI gates
+  3. **AI Track:** LLM/RAG & Agent evaluation harness + Langfuse tracing + AI security checks
 
-### Unit Testing Concepts:
-  - Understand the importance of unit testing and its role in automating test cases.
-  - Introduction to Test Automation Pyramid
-  - Start with any unit testing framework (Junit/TestNG/Pytest/NUnit etc)
-  - Learn about test organization (hooks/fixtures)
-  - Learn about test configurations
-  - Learn about the  core compomnet of the unit test framework (Annotiations, Parameters, Dependencies, Factories, Listeners, Dependency injection etc as applicable.)
-  - Understand about Assertions (AAA Pattern)
-  - Creating Layered architecture (clear segrigation between business logic/application logic/data/utils).
-  - Handling test data effectively.
-  - Creating useful test reports.
-  - Creating reusable utlilities.
+---
 
-### Test execution:
-  - Run test on local machine
-  - Deep dive into environment setup
-  - Test Execution patterns (sequencial vs parallel)
-  - Run test on docker container in local machine
-  - Run test on CI (example: github action)
-  - Run test on dedicated setup in cloud (example:EC2)
-  - Run test using cloud services (example: browserstack)
+## How to Follow This Roadmap
 
-<details>
-<summary>Project - Test Data Management System
-</summary>
+1. **Commit to 1 hour daily (or 4–5 focused hours/week).** Consistency beats weekend marathons.
+2. **Build in public.** Push every track's deliverable to a dedicated GitHub repo with a clear README and a green CI badge.
+3. **Measure before optimizing.** Know why a test or eval exists, what failure mode it catches, and what it costs to run in CI.
+4. **Stay grounded in fundamentals.** AI speeds up authoring, coverage analysis, and triage, but test design, risk-based coverage, and debugging remain human responsibilities.
 
-  ### Features to be added
-  #### Database Interactions:
-  - Connect to your chosen database (MySQL, PostgreSQL, etc.).
-  - Create classes to represent test data entities and map them to database tables.
-  - Implement methods for CRUD (Create, Read, Update, Delete) operations on test data.
-  #### Mock Data Generation:
-  - Use supported libraries for random data generation.
-  - Create custom logic for generating realistic data based on specific data types and formats.
-  #### Data Anonymization:
-  - Develop algorithms for masking or obfuscating sensitive information (e.g., names, addresses).
-  - Consider using libraries like Apache OpenBLAS for more advanced anonymization techniques.
-  #### Import/Export:
-  - Use file I/O capabilities to read and write test data from/to files (CSV, JSON, XML).
-  - Implement parsing and formatting logic for different data formats.
-  #### User Interface:
-  - Create a menu-driven console application for user input.
-  - Display options for managing test data, generating data, searching, importing/exporting, etc.
-  #### Test Framework Integration:
-  - Write unit tests to ensure the TDMP's functionalities work as expected.
-  - Create test cases for database interactions, data generation, anonymization, and other features.
-</details>
+---
 
-</details>
+## Maintainer & Connect
 
-<details>
-<summary> Common Automation tools & libraries - Intermediate Level
-</summary>
+Maintained by **Dimpy Adhikary** — Quality Architect.
+- **Blog:** [DTestHive (blog.dtesthive.in)](https://blog.dtesthive.in)
+- **LinkedIn:** [linkedin.com/in/dimpy-adhikary](https://www.linkedin.com/in/dimpy-adhikary/)
 
-  #### Web app Automation
-  - Understand common web application architectures (e.g., client-server, single-page applications).
-  - Recognize elements of website design and layout (headers, footers, navigations, forms).
-  - Practice manipulating DOM elements from browser console (adding/removing nodes, modifying attributes).
-  - Understand basic event handling and user interaction patterns on web pages.
-  - Explore different web automation frameworks (Example: Selenium, Cypress, Playwright) features
-  - Start with any one web automation library and learn it well.
-  - Learn common strategies for handling dynamic elements and page transitions.
-  - Understand debugging techniques for identifying and resolving web automation issues.
-
-  ### Mobile app Automation
-  - Understand how mobile apps interact with the device (operating system, sensors, hardware).
-  - Differentiate between native, hybrid, and web mobile app architectures.
-  - Grasp the concept of app packages, activities, and intents.
-  - Understand the need for emulators, simulators, and real devices for automation testing.
-  - Familiarize yourself with mobile device configuration and management tools.
-  - Compare and contrast popular mobile automation frameworks (Appium, Espresso etc).
-  - Choose a stable tool based on your app type, language preference, and project requirements.
-  - Deep dive into concepts like object locators, desired capabilities, driver configurations etc.
-  - Start with mobile web browser automation (e.g., Chrome on Android) for fundamental understanding.
-  - Progress to native app automation 
-  - Finally, explore hybrid app automation, understanding the interplay between native and web components.
-    
-  ### API Automation
-  - Understanding API basics: Grasp the fundamental concepts of APIs, including RESTful architecture, request-response patterns, HTTP methods (GET, POST, PUT, DELETE), status codes, authentication methods (basic, OAuth, tokens).
-  - Explore various Backend technologies used for API development, such as Node.js, Flask (Python), Spring Boot (Java)
-  - Choose appropriate API testing tools/libraries (Postman, RestAssured, Karate DSL or others based on your language and project needs.
-  - Configure necessary environments for testing, including test servers, API endpoints, mocking tools, and data setup.
-  - Learn how to construct and execute API requests using the chosen tool, handling different HTTP methods, headers, parameters, and body data.
-  - Understand the concept of serialization and deserialization for request body.
-  - Validate API responses for expected structure, data, status codes, and error messages.
-  - Learn how to use API chains for validating business scenarios using APIs.
-  - Manage test data effectively for different test cases, using techniques like parameterization and data-driven testing. 
-
-</details>
-
-<details>
-<summary> Design Patterns for Solving Testing Problems - Advanced level
-</summary>
-  
-  - Understand importantance of using design patterns in test code.
-  - Design pattern classifications
-  - Page Object for managing application side code in a web automation framework
-  - Factory method design pattern for enabling flexibility in test setup and teardown.
-  - Fluent Interface for enhancing test readability and maintainability by enabling method chaining.
-  - Decorator pattern for dynamically adding or modifying behavior of test objects without affecting their core functionality.
-  - Singleton pattern for managing shared resources or test configurations.
-  - Adapter pattern for facilitate testing with external systems or legacy code by adapting incompatible interfaces.
-  - Observer pattern can be used for implementing notification mechanisms or test reporting.
-  - Builder patterns for creating pojo classes in api framework.
-
-  <details>
-  <summary> Project
-  </summary>
-  
-  #### Web/mobile automation Framework 
-  - Create an automation framework using Page object and singleton design patterns supporting desktop and mobile chrome browser.
-  - Execute the tests using cloud based service (example: Lambdatest)
-
-  ### Web/API automation framework
-  - Combine web UI interaction capabilities with API testing functionalities within a single framework.
-
-  ### Rest API automation framework with complete test pyramid coverage.
-  - Start with any existing API backend code from github.
-  - Create a API automation framework adding tests in unit/integration/contract and end2end layers.
-
-  </details>
-
-</details>
-
-<details>
-<summary>Additional Automation Techniques & Tools - Intermediate Level
-</summary>
-
-- Static analysis/Style guides: Enforce code quality and consistency before execution (e.g., SonarQube, ESLint).
-- Contract testing: Ensure independent systems communicate as expected (e.g., Pact, Spring Cloud Contract).
-- Model Based Testing: Derive test cases from system model behavior (e.g., Conformiq Qtronic, GraphWalker).
-- Visual Validation:Verify UI appearance and layouts automatically (e.g., Applitools Eyes, Percy).
-- Test containers: Provide lightweight, isolated environments for tests (e.g., Testcontainers, Docker Compose).
-- Property based Testing: Generate varied inputs to uncover edge cases (e.g., Hypothesis, QuickCheck).
-- Mutation testing: Measure test effectiveness by intentionally introducing errors (e.g., Pitest, Stryker).
-- API Mocking: Simulate external services for testing in isolation (e.g., WireMock, MockServer).
-- Monitoring tools: Track application performance and health (e.g., Splunk, Datadog).
-- Performance testing tools: Measure application performance under load (e.g., JMeter, Gatling, K6, LightHouse).
-- Static Application Security Testing (SAST) Tools: Analyse source code for security vulnerabilities without needing to run the application. (e.g., SonarQube, Fortify)
-- Dynamic Application Security Testing (DAST) Tools: Scan running applications for vulnerabilities (e.g., Veracode, Qualys)
-- Secret scaners : Scan code for leaked secrets (e.g., Talisman,TruffleHog ) 
-
-</details>
-
-<details>
-<summary>Low-code/No-code Automation - Intermediate Level
-</summary>
-
-- Explore the world of low-code/no-code automation tools. 
-- Pick up any one low-code automation tool and understand the key features and limitations
-
-#### Project
-Create a keyword-driven automation frameworks similar to the low code tool you had explored.
-
-</details>
-
-<details>
-<summary>Cloud Based Test Infra Setup - Intermediate Level
-</summary>
-
-- Explore key offerings from various cloud providers like AWS CodeBuild, Google Cloud Build, Azure DevOps Pipelines, etc.
-- Setting up and configuring cloud-based automation pipelines for specific testing scenarios (e.g., web UI automation, API testing).
-- How to integrate Cloud-based automation environment with CI/CD pipelines for continuous testing and delivery.
-- Explore and understand essential security practices for cloud-based automation, like access control, secrets management, and vulnerability scanning.
-
-</details>
-
-<details>
-<summary>AI assistance in Automation
-</summary>
-  
-  - Code Generation and Completion 
-  - Template generation tools for generate boilerplate code, configuration files, and API client libraries automatically, saving you time and effort.
-  - Generate test scripts
-  - Generate test data
-  - Analyse test results for RCA
-    
-</details>
-
-<details>
-<summary>Additional Resources
-</summary>
-
-  ### Youtube Videos:
-  - [freeCodeCamp.org](https://www.youtube.com/playlist?list=PLWKjhJtqVAbnRT_hue-3zyiuIYj0OlpyG)
-  - [Coding With John](https://www.youtube.com/playlist?list=PLkeaG1zpPTHiMjczpmZ6ALd46VjjiQJ_8)
-  - [In28mins](https://www.youtube.com/playlist?list=PL91AF2D4024AA59AF)
-  - [Programming with Mosh](https://www.youtube.com/@programmingwithmosh)
-  - [Testing Mini Bytes](https://www.youtube.com/channel/UC6PTXUHb6j4Oxf0ccdRI11A)
-  - [Java Brains](https://www.youtube.com/@Java.Brains)
-
-  ### Blogs/Links
-  - https://jenkov.com/tutorials/java/index.html
-  - https://github.com/onlyfullstack/java-8-features
-  - https://github.com/PacktPublishing/Java-Coding-Problems
-  - https://www.baeldung.com/
-  - https://www.javacodegeeks.com/
-  - https://www.baeldung.com/java-jqwik-property-based-testing
-  - https://graphwalker.github.io/
-  - https://www.baeldung.com/java-mutation-testing-with-pitest
-  - https://martinfowler.com/articles/practical-test-pyramid.html
-
-</details>
-
-<details>
-<summary>How To Follow this Roadmap
-</summary>
-  
-  - Dedicate at least 1 hour daily to practising and learning new skills. Consistency is key to progress.
-  - Use a github repostory to push code and share with others.
-  - Create a 3-month plan with specific goals and review it monthly to adapt and adjust your roadmap as needed.
-  - The field of test automation is constantly evolving. Stay updated with the latest trends and technologies through blogs, conferences, and online communities.
-  - Connect with other automation engineers, participate in online forums and discussions, and learn from each other's experiences.
-</details>
+*Found this useful? Consider giving the repo a ⭐ or opening an issue to suggest improvements.*
