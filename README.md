@@ -12,7 +12,7 @@
 
 The role of the Automation Engineer / SDET has shifted from automating web/mobile/service layers to **building reliable test infrastructure, enforcing non-functional & security gates, and evaluating non-deterministic AI features**.
 
-- **Pruned:** Heavy Java-based exercises, console CRUD menu apps, and dated checklists *(preserved in the `v1-legacy-baseline` tag for reference)*.
+- **Pruned:** Heavy Java-based exercises, console CRUD menu apps, and outdated checklists *(preserved in the `v1-legacy-baseline` tag for reference)*.
 - **Upgraded:** Playwright-first web automation, full **Testing Pyramid** implementation (integration & contract testing), **deterministic guardrails** (linting, static analysis, mutation testing), **Testcontainers / ephemeral environments**, **advanced mocking** (WireMock, Floci), and **classic Performance & Security testing** (NFRs, SAST, DAST, pentesting basics, secret scans).
 - **Added:** Dedicated tracks for **AI-Assisted QA Workflows** *(including coverage gap analysis & dashboards)*, **LLM & RAG Evaluation**, **Testing AI Agents & Monitoring**, and **AI Security**.
 
@@ -20,11 +20,12 @@ The role of the Automation Engineer / SDET has shifted from automating web/mobil
 
 ## Core Philosophy
 
-Do not treat this roadmap as a list of tools to collect on a resume. Every track is designed to end with a **concrete engineering artifact**:
+Assure AI assistants are part of every step, from drafting specs to triaging diffs. Every track is designed to end with a **concrete engineering artifact**:
 
 - A runnable test or evaluation harness in GitHub
 - A CI/CD release gate with clear thresholds
 - A concise review checklist, quality dashboard, or evaluation scorecard
+- Lessons learnt note
 
 ---
 
@@ -44,6 +45,9 @@ Do not treat this roadmap as a list of tools to collect on a resume. Every track
 ---
 
 ## Roadmap Tracks
+> **⚡ Starting Point : AI-First Dev Setup:**
+> Before writing your first test, set up **one** coding assistant (**VS Code + GitHub Copilot** or **Claude Code**) with a project rules file (`.github/copilot-instructions.md` or `CLAUDE.md`).  
+> *See [Section 0 of Modern SDET Foundations](tracks/sdet-foundations.md#0-ai-first-dev-setup-pick-one) for the 5-minute setup.*
 
 | Track | Module | Focus Areas |
 | :--- | :--- | :--- |
