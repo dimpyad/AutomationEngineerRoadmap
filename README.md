@@ -47,20 +47,19 @@ Do not treat this roadmap as a list of tools to collect on a resume. Every track
 
 | Track | Module | Focus Areas |
 | :--- | :--- | :--- |
-| **01** | [Modern SDET Foundations](tracks/01-modern-sdet-foundations.md) | Python/TS essentials, System Design fundamentals (APIs, microservices, queues, SQL/NoSQL), Test Automation Pyramid (integration & contract tests), Playwright (desktop & mobile web, Appium for native mobile), deterministic guardrails (linting, static analysis, mutation testing), Testcontainers & ephemeral environments**, advanced mocking (WireMock, Floci), flaky test management |
-| **02** | [Cloud, CI/CD & Quality Gates](tracks/02-cloud-cicd-quality-gates.md) | Git, GitHub Actions & quality gates , cloud cross-browser & real-device testing (BrowserStack / Sauce Labs), deployment practices (canary, blue/green, feature flags, rollbacks), AWS fundamentals (IAM, S3, ECS/Lambda, CloudWatch, Secrets Manager), reliability & observability (SLIs, SLOs, SLAs, error budgets, logs, metrics, traces) |
-| **03** | [Performance NFRs & App Security](tracks/03-performance-and-security.md) | Performance testing & NFRs (load, stress, spike, soak, p95/p99 latency with k6/Locust/JMeter), App Security (SAST, DAST, secret/dependency scans, API/OWASP Top 10 & pentesting basics) |
-| **04** | [AI-Assisted QA Workflows](tracks/04-ai-assisted-qa-workflows.md) | Governed use of Cursor / Claude Code / Copilot, prompt & context engineering, MCP basics, AI-assisted test coverage improvement & quality dashboards, PR review guardrails, avoiding "hope-driven prompting" |
-| **05** | [LLM, RAG & Agent Evaluation](tracks/05-llm-rag-and-agent-evals.md) | LLM & RAG evals (golden datasets, deterministic vs. LLM-as-judge with DeepEval / Ragas / Promptfoo), Testing AI Agents & Memory (tool calls, multi-step workflows, agent memory: recall, freshness, contradiction handling, forgetting & cross-user isolation, tracing failures with Langfuse / LangSmith) |
-| **06** | [AI Security & Red-Teaming](tracks/06-ai-security.md) | OWASP Top 10 for LLM Applications, adversarial testing (prompt injection, jailbreaks, PII/data leakage, cross-tenant memory leaks, unauthorized tool use) using Promptfoo red-team / LLM Vulnerability Scanner (Garak)|
-
+| **01** | [Modern SDET Foundations](tracks/sdet-foundations.md) | Python/TS essentials, **System Design fundamentals** (APIs, microservices, queues, SQL/NoSQL), **Test Pyramid** (integration & contract tests), **Playwright** (desktop & mobile web; *Appium for native mobile*), deterministic guardrails (linting, static analysis, mutation testing), **Testcontainers & ephemeral environments**, **advanced mocking** (WireMock, Floci), flaky test management |
+| **02** | [Cloud, CI/CD & Quality Gates](tracks/cloud-cicd-quality-gates.md) | **GitHub Actions & quality gates** (*block/warn/quarantine*), **cloud cross-browser & real-device testing** (**BrowserStack / LambdaTest / Sauce Labs**), **deployment practices** (canary, blue/green, feature flags, rollbacks), **AWS fundamentals** (IAM, S3, ECS/Lambda, CloudWatch, Secrets Manager), **reliability & observability** (**SLIs, SLOs, SLAs, error budgets**, logs, metrics, traces) |
+| **03** | [Performance NFRs & App Security](tracks/performance-and-security.md) | **Performance testing & NFRs** (load, stress, spike, soak, p95/p99 latency with k6/Locust/JMeter), **App Security** (SAST, DAST, secret/dependency scans, API/OWASP Top 10 & pentesting basics) |
+| **04** | [AI-Assisted QA Workflows](tracks/ai-assisted-qa-workflows.md) | Governed use of Cursor / Claude Code / Copilot, **prompt & context engineering** (*write, select, compress, isolate*), MCP basics, **AI-assisted test coverage improvement & quality dashboards**, PR review guardrails, avoiding "hope-driven prompting" |
+| **05** | [LLM, RAG & Agent Evaluation](tracks/llm-rag-and-agent-evals.md) | **LLM & RAG evals** (golden datasets, deterministic vs. LLM-as-judge with DeepEval / Ragas / Promptfoo); **Testing AI Agents & Memory** (tool calls, multi-step workflows, **agent memory**: recall, freshness, contradiction handling, forgetting & cross-user isolation, tracing failures with Langfuse / LangSmith) |
+| **06** | [AI Security & Red-Teaming](tracks/ai-security.md) | **OWASP Top 10 for LLM Applications**, adversarial testing (prompt injection, jailbreaks, PII/data leakage, cross-tenant memory leaks, unauthorized tool use) using **Promptfoo red-team / LLM Vulnerability Scanner (Garak)** |
 ---
 
 ## 2026–2027 Tool Stack Snapshot
 
 Choose **one** primary stack per layer and go deep rather than sampling everything:
 
-| Layer | Primary 2026–2027 Stack | When to Use Alternatives |
+| Layer | Primary 2026–2027 Stack | Alternatives |
 | :--- | :--- | :--- |
 | **Languages** | **Python** *(AI evals, APIs, data pipelines)* & **TypeScript** *(Playwright / web)* | **Java / C#** when working inside established enterprise codebases. |
 | **Web, API & Mobile** | **Playwright** *(web & mobile web)*, **PyTest**, Postman / OpenAPI, **Pact** | **Appium** *(native/hybrid mobile)*, **Selenium** *(legacy)* |
