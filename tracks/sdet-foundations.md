@@ -8,6 +8,20 @@
 - **Core Deliverable:** A single runnable GitHub repository with a local web + backend sample app covering the Test Pyramid, Testcontainers isolation, boundary mocking, deterministic guardrails, and a Playwright desktop + mobile web suite.
 
 ---
+## 0. AI-First Dev Setup (Pick One)
+
+New to working with AI? Skim one of these **AI Fluency** starters first (free, beginner-friendly) before configuring your IDE:
+
+- [Anthropic — AI Fluency: Framework & Foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations/introduction-to-ai-fluency) *(4D framework: Delegation, Description, Discernment, Diligence)*
+- [Microsoft Learn — AI Fluency Path](https://learn.microsoft.com/en-us/training/paths/ai-fluency/) *(AI fundamentals, prompt engineering, critical thinking & responsible AI)*
+
+Then set up **one** coding assistant with a project rules file.
+
+| Setup | Best For | Quick Setup | Project Rules File |
+| :--- | :--- | :--- | :--- |
+| **VS Code + GitHub Copilot** | Inline diffs and Agent mode inside the editor | [GitHub Copilot Setup Guide](https://docs.github.com/en/copilot/getting-started-with-github-copilot) | `.github/copilot-instructions.md` |
+| **Claude Code (CLI / Desktop)** | Terminal-driven loops (explore → write → run → fix) | [Claude Code Quickstart](https://docs.anthropic.com/en/docs/claude-code/quickstart) | `CLAUDE.md` |
+---
 
 ## 1. Python & TypeScript Essentials
 
