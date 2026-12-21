@@ -1,6 +1,6 @@
 # Automation Engineer Roadmap (2026 - 2027 Edition)
 
-> **A roadmap for Modern and AI-Enabled Automation Engineers**, moving beyond legacy tool checklists toward deterministic quality guardrails, performance & security testing, automated AI evaluation, and production-grade CI/CD gates.
+> **A roadmap for Modern and AI-Enabled Automation Engineers**, moving beyond legacy tool checklists toward deterministic quality guardrails, performance & security testing, automated AI evaluation, and production grade CI/CD gates.
 
 ![Edition](https://img.shields.io/badge/Edition-2026--2027-blue)
 ![Focus](https://img.shields.io/badge/Focus-AI--Enabled_SDET_%26_QE_Architecture-green)
@@ -20,7 +20,7 @@ The role of the Automation Engineer / SDET has shifted from automating web/mobil
 
 ## Core Philosophy
 
-Assure AI assistants are part of every step, from drafting specs to triaging diffs. Every track is designed to end with a **concrete engineering artifact**:
+Assure AI assistants are part of every step, from drafting specs to triaging diffs under human review. Every track is designed to end with a **concrete engineering artifact**:
 
 - A runnable test or evaluation harness in GitHub
 - A CI/CD release gate with clear thresholds
@@ -32,15 +32,15 @@ Assure AI assistants are part of every step, from drafting specs to triaging dif
 ## Choose Your Track
 
 > **Note:**
-> - This roadmap is a **guideline**, not a complete syllabus—adapt it to your stack and goals.
-> - **Tracks 01 and 02** are the core foundation; complete them before moving to the AI tracks (**04–06**).
+> - This roadmap is a **guideline**, not a complete syllabus, adapt it to your stack and goals.
+> - **Tracks 01 and 02** are the core foundation, complete them before moving to the AI tracks (**04–06**).
 > - **Problem solving and critical thinking** aren't separate tracks because they apply to every step here.
 
 | Target Role | Recommended Tracks | Key Outcome |
 | :--- | :--- | :--- |
 | **SDET** | **01 → 02** *(Foundation)* + **03** | Master **system design fundamentals**, the full Test Pyramid (unit, integration, contract, E2E), ephemeral environments, deterministic guardrails, AWS/CI quality gates, **SLI/SLO/SLA & error budgets**, and performance/security checks. |
 | **AI-Enabled SDET** | **01 → 02** *(Prerequisite)* → **04 → 05** | Build on a solid SDET foundation to use AI coding tools safely, close coverage gaps, evaluate LLM/RAG outputs, and test AI agents. |
-| **Quality / AI Eval Architect** | **All Tracks (01–06)** + **Capstones** | Shift from writing tests to **designing shared test & evaluation platforms**, owning **org-wide NFR & AI security release gates** (including red-teaming), and turning production incidents into automated regression suites. |
+| **Quality / AI Eval Architect** | **All Tracks (01–06)** + **Capstones** | Shift from writing tests to **designing shared test & evaluation platforms**, owning **org-wide NFR & AI security release gates** (including red-teaming). |
 
 ---
 
@@ -74,15 +74,6 @@ Choose **one** primary stack per layer and go deep rather than sampling everythi
 | **AI Coding & Coverage** | **Claude Code**, **Cursor**, **GitHub Copilot**, Playwright MCP | Use for test generation, coverage gap discovery, and reporting dashboards—always under human review. |
 | **LLM, RAG & Agent Evals** | **DeepEval**, **Ragas**, **Promptfoo**, **Langfuse** *(open-source)*, **LangSmith** | Custom Python harnesses when domain rubrics need tight control. |
 | **AI Security & Red-Teaming** | **Promptfoo red-team**, **Garak**, OWASP LLM Top 10 | Internal guardrail proxies for PII scrubbing & policy enforcement. |
-
----
-
-## Capstones
-
-- **[Capstone Project Specs](projects/capstone-specs.md)** — Three self-contained portfolio projects aligned to each path:
-  1. **SDET Track:** Playwright + API/Contract tests + Testcontainers + GitHub Actions & BrowserStack
-  2. **Performance & Security Track:** k6 NFR thresholds + SAST/DAST/secret scan CI gates
-  3. **AI Track:** LLM/RAG & Agent evaluation harness + Langfuse tracing + AI security checks
 
 ---
 
