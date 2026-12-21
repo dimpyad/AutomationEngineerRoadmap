@@ -2,7 +2,7 @@
 
 > **Goal:** Build the engineering foundation required to design reliable, fast, deterministic test suites before adding cloud scale (Track 02) or AI capabilities (Tracks 04–06).
 
-- **Target Role:** SDET, AI-Enabled SDET, Quality Architect
+- **Target Role:** SDET, AI-Enabled SDET
 - **Estimated Time:** 3–4 weeks (at ~1 hour/day or 4–5 focused hours/week)
 - **Prerequisite:** Basic Git, command line, and reading code in at least one language
 - **Core Deliverable:** A single runnable GitHub repository with a local web + backend sample app covering the Test Pyramid, Testcontainers isolation, boundary mocking, deterministic guardrails, and a Playwright desktop + mobile web suite.
@@ -10,7 +10,7 @@
 ---
 ## 0. AI-First Dev Setup (Pick One)
 
-New to working with AI? Skim one of these **AI Fluency** starters first (free, beginner-friendly) before configuring your IDE:
+New to working with AI? Skim one of these **AI Fluency** starters first (free and beginner-friendly) before configuring your IDE:
 
 - [Anthropic — AI Fluency: Framework & Foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations/introduction-to-ai-fluency) *(4D framework: Delegation, Description, Discernment, Diligence)*
 - [Microsoft Learn — AI Fluency Path](https://learn.microsoft.com/en-us/training/paths/ai-fluency/) *(AI fundamentals, prompt engineering, critical thinking & responsible AI)*
